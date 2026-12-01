@@ -1,0 +1,755 @@
+<!DOCTYPE html>
+<html lang="zh-tw"
+  x-data
+  :class="{ dark: $store.darkMode.isDark(), light: !$store.darkMode.isDark() }"
+  :data-theme="$store.darkMode.theme()">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我是一個沒有歸屬感的人 | 曉雲ㄉ避風港</title>
+
+    
+    
+
+
+
+<link rel="canonical" href="https://shizukumo.github.io/posts/20261201/" />
+
+
+
+
+
+<meta name="author" content="曉雲Shizukumo" />
+<meta name="description" content="總是活得很疏離，所以想為自己建造一個平靜的避風港。" />
+
+
+<meta name="keywords" content="影片稿,心理紀錄">
+
+
+
+<meta name="generator" content="Hugo 0.170.1">
+
+
+
+
+<meta property="og:url" content="https://shizukumo.github.io/posts/20261201/">
+	<meta property="og:site_name" content="曉雲ㄉ避風港">
+	<meta property="og:title" content="我是一個沒有歸屬感的人">
+	<meta property="og:description" content="總是活得很疏離，所以想為自己建造一個平靜的避風港。">
+	<meta property="og:locale" content="zh_tw">
+	<meta property="og:type" content="article">
+		<meta property="article:section" content="posts">
+		<meta property="article:published_time" content="2026-12-01T22:57:12+08:00">
+		<meta property="article:modified_time" content="2026-12-01T22:57:12+08:00">
+		<meta property="article:tag" content="影片稿">
+		<meta property="article:tag" content="心理紀錄">
+		<meta property="og:image" content="https://shizukumo.github.io/posts/20261201/3.png">
+
+
+
+
+	<meta name="twitter:card" content="summary_large_image">
+	<meta name="twitter:image" content="https://shizukumo.github.io/posts/20261201/3.png">
+	<meta name="twitter:title" content="我是一個沒有歸屬感的人">
+	<meta name="twitter:description" content="總是活得很疏離，所以想為自己建造一個平靜的避風港。">
+
+
+
+
+  
+
+<link rel="stylesheet" href="/css/output.min.css" />
+
+
+
+
+    
+
+
+<style>
+  pre {
+    padding: 1em;
+    overflow: auto;
+  }
+</style>
+
+
+
+
+
+
+
+
+
+    
+    <link rel="stylesheet" href="/css/custom.css" />
+    
+
+    <script>
+      window.lightTheme = 'retro'
+      window.darkTheme = 'forest'
+
+      ;(function() {
+        const isDark = ('hugo-theme-dream-is-dark' in localStorage)
+          ? window.localStorage.getItem('hugo-theme-dream-is-dark') === 'y'
+          : window.matchMedia('(prefers-color-scheme: dark)').matches
+        const theme = isDark ? window.darkTheme : window.lightTheme
+
+        document.documentElement.setAttribute('data-theme', theme)
+        document.documentElement.classList.add(isDark ? 'dark' : 'light')
+      })()
+    </script>
+    <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.17.5/dist/cdn.min.js" integrity="sha256-tANunprCL6b2rhuikuAV4fPpyF0Neec+TI65uxObUi4=" crossorigin="anonymous"></script>
+  </head>
+
+  <body x-data="{
+    flip: false,
+  }">
+    
+
+    
+<nav class="mt-4 lg:mt-8 py-4">
+
+  
+  <div class="container flex justify-between px-4">
+  
+    <section class="flex items-center gap-2">
+      
+      
+      <button type="button" class="avatar dream-flip-avatar w-12 h-12 shrink-0 rounded-full cursor-pointer"
+        @click="flip = !flip" title="" aria-label="" :aria-pressed="flip">
+      
+        <span class="dream-flip-avatar-face block w-12 h-12 rounded-full overflow-hidden select-none">
+          <img src="/%e5%b0%b7%e5%b0%ac.png" alt="曉雲ㄉ避風港" />
+        </span>
+      
+      </button>
+      
+
+      
+      <div>
+        
+        <a href="/" class="text-lg font-semibold cursor-pointer">
+          曉雲ㄉ避風港
+        </a>
+        
+        
+        <div class="text-base-content/60 text-sm">只是想心安理得地活著</div>
+        
+      </div>
+      
+    </section>
+
+    
+    
+      
+    
+
+    
+      
+    
+      
+    
+
+    <div class="dropdown dropdown-end sm:hidden">
+      <div tabindex="0" role="button" class="btn btn-ghost btn-square" aria-label="Select an option">
+        <ion-icon name="menu" class="text-2xl"></ion-icon>
+      </div>
+      <ul tabindex="0" class="dropdown-content menu w-36 bg-base-100 rounded-box z-10 shadow-md">
+        
+        
+
+
+
+
+<li>
+  <a class="inline-flex items-center p-2 cursor-pointer" href="/about/" target="" title="">
+    
+    <ion-icon name="information-circle"></ion-icon>
+    
+    
+  </a>
+</li>
+
+
+
+
+        
+        
+
+
+
+
+<li>
+  <a class="inline-flex items-center p-2 cursor-pointer" href="https://www.youtube.com/@shizukumo_art" target="" title="">
+    
+    <ion-icon name="play"></ion-icon>
+    
+    
+  </a>
+</li>
+
+
+
+
+        
+        
+<li>
+  <a class="inline-flex items-center p-2 cursor-pointer" href="/categories" title="">
+    <ion-icon name="grid"></ion-icon>
+    
+  </a>
+</li>
+
+
+        
+        
+<li>
+  <a class="inline-flex items-center p-2 cursor-pointer" href="/posts" title="">
+    <ion-icon name="archive"></ion-icon>
+    
+  </a>
+</li>
+
+
+        
+        
+<li>
+  <a class="group inline-flex items-center p-2 cursor-pointer" href="/search" title="">
+    <ion-icon name="search"></ion-icon>
+    
+  </a>
+</li>
+
+
+        
+      </ul>
+    </div>
+    <section class="hidden sm:flex sm:items-center sm:gap-2 md:gap-4">
+      
+
+      
+      
+
+
+
+
+  
+  <a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary" href="/about/" target="" title="">
+    <ion-icon class="group-hover:text-primary-content" name="information-circle"></ion-icon>
+  </a>
+  
+
+
+
+
+      
+      
+
+
+
+
+  
+  <a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary" href="https://www.youtube.com/@shizukumo_art" target="" title="">
+    <ion-icon class="group-hover:text-primary-content" name="play"></ion-icon>
+  </a>
+  
+
+
+
+
+      
+      
+<a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary" href="/categories" title="">
+  <ion-icon class="group-hover:text-primary-content" name="grid"></ion-icon>
+</a>
+
+
+      
+      
+<a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary" href="/posts" title="">
+  <ion-icon class="group-hover:text-primary-content" name="archive"></ion-icon>
+</a>
+
+
+      
+      
+<a class="group inline-flex items-center p-2 rounded-full cursor-pointer hover:bg-primary" href="/search" title="">
+  <ion-icon class="group-hover:text-primary-content" name="search"></ion-icon>
+</a>
+
+
+      
+
+      
+    </section>
+  </div>
+</nav>
+
+
+    <div class="flip-container" :class="{ 'flip-it': flip }">
+      <div class="flipper">
+        <div class="front" :inert="flip">
+          <div class="container">
+            
+<div class="lg:grid lg:grid-cols-4 gap-4 mt-4 px-4">
+  <div class="hidden lg:block">
+    
+  </div>
+
+  <div class="lg:col-span-2">
+    <article class="mx-auto prose prose-quoteless dark:prose-invert" id="dream-single-post-main" itemscope itemtype="http://schema.org/Article">
+      
+	<meta itemprop="name" content="我是一個沒有歸屬感的人">
+	<meta itemprop="description" content="總是活得很疏離，所以想為自己建造一個平靜的避風港。">
+	<meta itemprop="datePublished" content="2026-12-01T22:57:12+08:00">
+	<meta itemprop="dateModified" content="2026-12-01T22:57:12+08:00">
+	<meta itemprop="wordCount" content="76">
+	<meta itemprop="image" content="https://shizukumo.github.io/posts/20261201/3.png">
+	<meta itemprop="keywords" content="影片稿,心理紀錄">
+
+      
+      <header class="mb-8 not-prose">
+        
+        
+        <div id="custom-article-title-box" class="px-5 py-4 rounded-xl mb-4">
+          <h1 itemprop="headline" class="text-3xl font-bold m-0 text-base-content">我是一個沒有歸屬感的人</h1>
+        </div>
+
+        
+        <div class="flex justify-between items-center text-sm text-base-content/70 px-1 font-normal">
+          <div>
+            
+              <span data-format="luxon">2026-12-01T22:57:12&#43;08:00</span>
+            
+          </div>
+
+          <div class="flex items-center gap-2">
+            
+            
+              <div class="flex items-center">
+  
+  <span>@</span>
+  
+
+  <span itemprop="author" itemscope itemtype="https://schema.org/Person">
+  
+    <span itemprop="name">曉雲Shizukumo</span>
+  
+  </span>
+</div>
+
+            
+          </div>
+        </div>
+      </header>
+
+      <section id="dream-single-post-content" itemprop="articleBody">
+        
+          <figure>
+            <img class="z-30" src="3.png" alt="我是一個沒有歸屬感的人" />
+            
+          </figure>
+        
+
+        <p><a href="https://youtu.be/8qJLoLb6ZX4" target="_blank">我是一個沒有歸屬感的人【曉雲ㄉ心理避風港 EP01】</a></p>
+<p>我自己本身一直是一個沒有歸屬感的人。</p>
+<p>什麼叫做沒有歸屬感？ 那是一種疏離、有點荒謬與抽離。
+白話來說就是我是誰，我在哪？ 的感覺。</p>
+<p>就像你在一個空間裡面，處於真空的狀態，時間好像也突然變成慢動作在播放。
+然後你漂浮在空中， 看著一切發生。</p>
+<p>這種感覺是從我很小的時候，青春期之前便有的。
+本來是很細微很細微的不適感，然而長大成人之後， 也都揮之不去。</p>
+<p>我一直以為可能單純是邊緣人且喜歡獨處的關係吧。
+然而這一種疏離感其實在很多親密的關係裡面一直也都會出現。</p>
+<h2 id="舉例">舉例</h2>
+<p>比較親近關係的舉例，就例如說是家人之間。</p>
+<p>我從很小的時候，跟父母出門， 我走在比較後面，看著他們聊天的背影。
+這種時候我總是會感覺到非常疏離，就好像我 不是屬於在這個家裡。</p>
+<p>在一般的朋友交往當中，兩個人以上在聊天的時候，我就會自動成為那個，開始越來越安靜的狀態，看著大家聊天。</p>
+<p>更不用論不熟的關係了。
+像學生時期在教室裡面大家三五成群聊天，或者身處活潑正向的公司當中，這個時候也會覺得，我在這幹嘛？時常是坐在角落， 默默地看著一切。</p>
+<p>參加一些演唱會或派對， 喜歡偶像或動漫，當你有自己興趣在那個當中，會很有自豪我是粉絲的一份子。
+可是當你慢慢失去興趣之後，你又不屬於這個地方。</p>
+<p>那講到最強烈、最極端的那一種疏離感，是我第一次就是去教會的時候。
+那是很小的時候，單純為了糖果餅乾去體驗看看。
+當你發現你身邊所有的人都非常虔誠地在禱告， 我也是會出現了非常非常強烈的，我是誰我在哪的感覺。</p>
+<h2 id="原因">原因</h2>
+<p>我思考了可能的原因。
+最大的可能，應該是我就是個高敏感的人吧。
+那常常處在一個觀察者的狀態。
+就是在觀察這個世界發生什麼事，然後這個人在幹嘛，為什麼會這樣。</p>
+<p>有點像記者的那個角色，開啟上帝視角。
+當你在觀察的時候，就不會是參與者，所以你不在當中。</p>
+<p>第二個原因，有可能是我本來就不屬於這個群體，就是說我來到一個本來就不是我該呆的地方， 才會有所謂疏離感。</p>
+<p>第三個的話， 有聽過一個概念是， 就是當你需要去奉獻你自己或者是去付出一些時間精力在一件事情或一個群體的時候， 其實它會慢慢產生一個歸屬感。</p>
+<p>但我其實也不太真的確定到底是什麼原因啊。</p>
+<h2 id="然後呢">然後呢？</h2>
+<p>那然後呢？ 人真的有需要歸屬感嗎？ 就即使你孤單寂寞冷，還是可以活得好好的，就自己獨自升級啊，也不會真的那麼困擾。</p>
+<p>好處就是可以比較獨立，看事情比較客觀，自由度也會比較高，因為你不會特別被某一個群體束縛嘛。</p>
+<p>可是呢， 老實說沒有歸屬感的這件事情一直在我心裡面盤旋不去，偶爾會意識到淡淡的哀傷嗎？</p>
+<p>其實一直會去羨慕說有&quot;根&quot;的人， 例如說時候看到一些部落， 原住民部落，或是有人對他的故鄉 有非常強烈的情懷。</p>
+<p>我是沒有經歷過這種感覺的人， 可能從小就都市小孩吧， 所以就算 好幾個月沒有回來， 當踏上這片土地的時候， 就很難會有那種感覺。</p>
+<h2 id="結論">結論</h2>
+<p>結論就是， 既然我一直在尋找歸屬感， 那為什麼不如我就自己給我自己歸屬感呢？ 那不就皆大歡喜了嗎？ 這也是我想要創立這個頻道的原因啊。</p>
+<p>想要創建一個屬於自己的避風港， 放一些心裡的記錄啊，聊聊一個小小的主題， 或者是一些煩惱， 那偶爾應該會放一些手繪影片，或者是分享一些旅居的心得。</p>
+<p>那當然如果能夠遇到對一些主題有共鳴的人，那就更好了。</p>
+<p>不知道對你來說，歸屬感是什麼呢？ 你在什麼時候會特別感覺到自己不屬於這個地方呢？</p>
+
+
+        
+        
+        <div id="custom-post-taxonomies" class="not-prose mt-8 pt-4 border-t border-base-content/10 flex flex-wrap gap-2">
+          
+            <a href="/categories/%E5%BF%83%E7%90%86%E9%81%BF%E9%A2%A8%E6%B8%AF" class="custom-cat-badge text-sm">
+              📁 心理避風港
+            </a>
+          
+          
+            <a href="/tags/%E5%BD%B1%E7%89%87%E7%A8%BF" class="custom-tag-badge text-sm">
+              # 影片稿
+            </a>
+          
+            <a href="/tags/%E5%BF%83%E7%90%86%E7%B4%80%E9%8C%84" class="custom-tag-badge text-sm">
+              # 心理紀錄
+            </a>
+          
+        </div>
+        
+
+        
+      </section>
+
+      
+      <div class="divider"></div>
+      <div class="flex flex-col md:flex-row justify-between gap-4">
+        
+        <a role="button" class="btn btn-outline h-12" href="/posts/top_20261117/" title="《置頂》歡迎來到我的避風港">
+          <ion-icon name="chevron-back"></ion-icon>
+          <div class="inline-flex flex-col items-start">
+            <span class="text-base-content/60 text-xs font-normal"></span>
+            <span class="max-w-48 truncate">《置頂》歡迎來到我的避風港</span>
+          </div>
+        </a>
+        
+
+        
+        <a role="button" class="btn btn-outline h-12" href="/posts/20261118/" title="回歸創作初衷">
+          <div class="inline-flex flex-col items-end">
+            <span class="text-base-content/60 text-xs font-normal"></span>
+            <span class="max-w-48 truncate">回歸創作初衷</span>
+          </div>
+          <ion-icon name="chevron-forward"></ion-icon>
+        </a>
+        
+      </div>
+      
+
+      
+    </article>
+  </div>
+
+  <div
+    x-data="tocHighlighter()"
+    @scroll.window="debouncedScroll"
+    class="hidden lg:flex lg:flex-col lg:items-end"
+  >
+    
+      <nav id="TableOfContents">
+  <ul>
+    <li><a href="#舉例">舉例</a></li>
+    <li><a href="#原因">原因</a></li>
+    <li><a href="#然後呢">然後呢？</a></li>
+    <li><a href="#結論">結論</a></li>
+  </ul>
+</nav>
+    
+  </div>
+</div>
+
+
+            
+<footer class="flex flex-col md:flex-row justify-between items-center gap-4 px-4 py-12">
+
+  
+  <div class="flex flex-col">
+    <div>
+  
+  <p>© 2026 曉雲ㄉ避風港</p>
+  
+
+  
+  <p class="text-sm">
+    🌱
+    <span class="text-base-content/60">
+      Powered by <a class="hover:underline" href="https://gohugo.io/" target="_blank">Hugo</a> with theme
+      <a class="hover:underline" href="https://github.com/g1eny0ung/hugo-theme-dream" target="_blank">Dream</a>.</span
+    >
+  </p>
+  
+</div>
+
+  </div>
+
+  
+  <div class="flex items-center gap-6">
+    <div class="flex items-center">
+      <script src="https://counter.hacc.cc/counter.asp?name=ivy0130ivy&dir=1931"></script>
+    </div>
+    <div>
+      <div
+  x-data="{ icons: [
+    { name: 'sunny', status: 'n' },
+    { name: 'moon', status: 'y' },
+    { name: 'desktop', status: 'auto' }
+  ] }"
+  class="flex items-center gap-2 h-8 px-2 bg-base-100 border border-base-content/30 rounded-full"
+>
+  <template x-for="icon in icons">
+    <div
+      role="button"
+      tabindex="0"
+      :aria-label="'Select ' + icon.name + ' mode'"
+      class="group inline-flex justify-center items-center p-1 rounded-full cursor-pointer hover:bg-primary"
+      :class="$store.darkMode.icon() === icon.name && 'bg-primary'"
+      @click="$store.darkMode.toggle(icon.status)"
+    >
+      <ion-icon
+        :name="`${icon.name}-outline`"
+        class="group-hover:text-primary-content"
+        :class="$store.darkMode.icon() === icon.name && 'text-primary-content'"
+      >
+      </ion-icon>
+    </div>
+  </template>
+</div>
+
+    </div>
+  </div>
+</footer>
+
+
+
+
+  
+
+  
+
+  
+
+
+
+<div id="hugo-site-stats" data-posts="3" data-words="132" style="display: none;"></div>
+          </div>
+        </div>
+        
+        <div class="back" inert :inert="!flip" data-nosnippet>
+          <div class="container">
+            
+              <div class="dream-grid dream-grid-about">
+  
+  
+  
+  <div class="w-full md:w-1/2 lg:w-1/3 xl:w-1/4 p-4 dream-column">
+    <article
+      class="card bg-base-100 hover:bg-base-content/10 shadow-xl dark:border dark:border-base-content/30"
+    >
+      <div class="card-body">
+        <div class="card-title">關於 曉雲Shizukumo</div>
+
+        <div class="prose dark:prose-invert">
+          <p>台灣人，2026年底起步的創作者。
+喜歡繪畫與寫作，喜歡獨處與散步，喜歡沉思靜心。
+第一次自行架站，會持續記錄我的創作心得與日常。</p>
+
+        </div>
+      </div>
+    </article>
+  </div>
+  
+  <div class="w-full md:w-1/2 lg:w-1/3 xl:w-1/4 p-4 dream-column">
+    <article
+      class="card bg-base-100 hover:bg-base-content/10 shadow-xl dark:border dark:border-base-content/30"
+    >
+      <div class="card-body">
+        <div class="card-title">社群連結</div>
+
+        <div class="prose dark:prose-invert">
+          <p><a href="https://www.youtube.com/@shizukumo_art" target="_blank">曉雲ㄉ創作頻道</a></p>
+
+        </div>
+      </div>
+    </article>
+  </div>
+  
+  
+
+  
+</div>
+
+            
+
+            
+<footer class="flex flex-col md:flex-row justify-between items-center gap-4 px-4 py-12">
+
+  
+  <div class="flex flex-col">
+    <div>
+  
+  <p>© 2026 曉雲ㄉ避風港</p>
+  
+
+  
+  <p class="text-sm">
+    🌱
+    <span class="text-base-content/60">
+      Powered by <a class="hover:underline" href="https://gohugo.io/" target="_blank">Hugo</a> with theme
+      <a class="hover:underline" href="https://github.com/g1eny0ung/hugo-theme-dream" target="_blank">Dream</a>.</span
+    >
+  </p>
+  
+</div>
+
+  </div>
+
+  
+  <div class="flex items-center gap-6">
+    <div class="flex items-center">
+      <script src="https://counter.hacc.cc/counter.asp?name=ivy0130ivy&dir=1931"></script>
+    </div>
+    <div>
+      <div
+  x-data="{ icons: [
+    { name: 'sunny', status: 'n' },
+    { name: 'moon', status: 'y' },
+    { name: 'desktop', status: 'auto' }
+  ] }"
+  class="flex items-center gap-2 h-8 px-2 bg-base-100 border border-base-content/30 rounded-full"
+>
+  <template x-for="icon in icons">
+    <div
+      role="button"
+      tabindex="0"
+      :aria-label="'Select ' + icon.name + ' mode'"
+      class="group inline-flex justify-center items-center p-1 rounded-full cursor-pointer hover:bg-primary"
+      :class="$store.darkMode.icon() === icon.name && 'bg-primary'"
+      @click="$store.darkMode.toggle(icon.status)"
+    >
+      <ion-icon
+        :name="`${icon.name}-outline`"
+        class="group-hover:text-primary-content"
+        :class="$store.darkMode.icon() === icon.name && 'text-primary-content'"
+      >
+      </ion-icon>
+    </div>
+  </template>
+</div>
+
+    </div>
+  </div>
+</footer>
+
+
+
+
+  
+
+  
+
+  
+
+
+
+<div id="hugo-site-stats" data-posts="3" data-words="132" style="display: none;"></div>
+          </div>
+        </div>
+        
+      </div>
+    </div>
+
+    
+  <script src="https://cdn.jsdelivr.net/npm/imagesloaded@5.0.0/imagesloaded.pkgd.min.js" integrity="sha256-htrLFfZJ6v5udOG+3kNLINIKh2gvoKqwEhHYfTTMICc=" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/masonry-layout@4.2.2/dist/masonry.pkgd.min.js" integrity="sha256-Nn1q/fx0H7SNLZMQ5Hw5JLaTRZp0yILA/FRexe19VdI=" crossorigin="anonymous"></script>
+
+  
+  
+    
+  
+  <script src="/js/grid.min.js"></script>
+
+
+
+
+  
+
+<script src="/js/main.min.js"></script>
+
+    
+
+
+  <script
+  src="https://cdn.jsdelivr.net/npm/luxon@3.7.2/build/global/luxon.min.js"
+  integrity="sha256-UWxf6lyCvfH7XEcrmq/cqc2m3IBrLBLOnWLC4Pw0gQQ="
+  crossorigin="anonymous"
+></script>
+<script>
+  format()
+
+  function format() {
+    document.querySelectorAll('span[data-format="luxon"]').forEach((el) => {
+      const date = el.textContent
+
+      el.textContent = luxon.DateTime.fromISO(date, { locale: 'zh-tw' }).toFormat(
+        'yyyy年MM月dd日',
+      )
+    })
+  }
+</script>
+
+
+
+
+
+
+
+  
+
+<script src="/js/toc.min.js"></script>
+
+
+
+
+
+
+
+    
+
+    
+
+    
+      <script src="/js/disable-right-click.js"></script>
+    
+      <script src="/js/theme-color.js"></script>
+    
+
+    
+      
+      <script async src="https://www.googletagmanager.com/gtag/js?id=G-GZE30TGDZY"></script>
+      <script>
+        var doNotTrack = false;
+        if ( true ) {
+          var dnt = (navigator.doNotTrack || window.doNotTrack || navigator.msDoNotTrack);
+          var doNotTrack = (dnt == "1" || dnt == "yes");
+        }
+        if (!doNotTrack) {
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+          gtag('config', 'G-GZE30TGDZY');
+        }
+      </script>
+    
+
+    <script type="module" src="https://cdn.jsdelivr.net/npm/ionicons@8.1.0/dist/ionicons/ionicons.esm.js" integrity="sha256-nV54vbcmAakPnygPy6nvhg7LVyKELt7WF3KHWuRBUZo=" crossorigin="anonymous"></script>
+  </body>
+</html>
